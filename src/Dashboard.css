@@ -1,0 +1,186 @@
+/* ================= NAVBAR ================= */
+.navbar {
+  background: #0b2a3b;
+  color: #fff;
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.user-menu {
+  position: relative;
+  cursor: pointer;
+}
+
+.welcome {
+  font-size: 14px;
+}
+
+/* Dropdown (React state based) */
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 32px;
+  background: #fff;
+  color: #000;
+  width: 180px;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.25);
+  z-index: 1000;
+}
+
+.dropdown div {
+  padding: 10px 14px;
+  font-size: 14px;
+}
+
+.dropdown div:hover {
+  background: #f2f2f2;
+}
+
+/* ================= STUDIES PAGE ================= */
+.studies-wrapper {
+  padding: 20px 30px;
+  background: #f4f6f8;
+  min-height: 100vh;
+}
+
+.studies-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Grid */
+.studies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 240px);
+  gap: 20px;
+}
+
+/* Card */
+.study-card {
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+  overflow: hidden;
+  font-size: 13px;
+}
+
+/* Card Header */
+.study-header {
+  background: #6f7f91;
+  color: #fff;
+  padding: 7px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Card Body */
+.study-body {
+  padding: 14px;
+  text-align: center;
+}
+
+.study-logo {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.study-name {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.study-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #666;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.enrolled {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #999;
+}
+
+/* ================= PROFILE PAGE ================= */
+.profile-container {
+  padding: 25px 30px;
+  background: #f4f6f8;
+  min-height: 100vh;
+}
+
+.profile-title {
+  color: #f37021;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* Profile Card */
+.profile-card {
+  background: #fff;
+  padding: 25px;
+  width: 900px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+/* PDF-like layout */
+.pdf-style {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+}
+
+/* Avatar */
+.profile-avatar {
+  min-width: 120px;
+}
+
+.avatar-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #c24b2a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: #fff;
+}
+
+/* Profile details */
+.profile-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  width: 100%;
+}
+
+.profile-column p {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.profile-column span:first-child {
+  color: #666;
+}
+
+.profile-column span:last-child {
+  font-weight: 500;
+}

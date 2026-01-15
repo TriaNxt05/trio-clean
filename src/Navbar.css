@@ -1,0 +1,13 @@
+.navbar {
+  background: #0b2a3b;
+  color: #fff;
+  padding: 10px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
