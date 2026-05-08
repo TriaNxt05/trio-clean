@@ -92,3 +92,17 @@ th {
   font-weight: 500;
   color: #000;
 }
+.study-org-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.study-dropdown-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 10px;
+  margin-top: 2px;
+}

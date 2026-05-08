@@ -1,10 +1,11 @@
 import Navbar from "./Navbar";
 import "./Dashboard.css";
-
+import { useState } from "react";
 function Profile() {
+	const [, setSelectedPage] = useState("home");
   return (
     <>
-      <Navbar />
+      <Navbar setSelectedPage={setSelectedPage} />
 
       <div className="profile-container">
         <h2 className="profile-title">User Profile</h2>

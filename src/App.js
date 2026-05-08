@@ -1,3 +1,4 @@
+import React from "react";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Login from "./Login";
 import Register from "./Register";
@@ -6,7 +7,10 @@ import Profile from "./Profile";
 import StudyDetails from "./StudyDetails";
 import VisitDetails from "./VisitDetails";
 import SubjectProfile from "./SubjectProfile";
+import ProtectedRoute from "./ProtectedRoute";
+import ForgotPassword from "./ForgotPassword";
 function App() {
+	
   return (
     <BrowserRouter>
       <Routes>
@@ -18,16 +22,53 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
 
-        {/* Main */}
-        <Route path="/dashboard" element={<Dashboard />} />
-        <Route path="/profile" element={<Profile />} />
+        {/* 🔒 Protected Routes */}
+        <Route
+          path="/dashboard"
+          element={
+            <ProtectedRoute>
+              <Dashboard />
+            </ProtectedRoute>
+          }
+        />
 
-        {/* Study */}
-        <Route path="/study/:code" element={<StudyDetails />} />
+        <Route
+          path="/profile"
+          element={
+            <ProtectedRoute>
+              <Profile />
+            </ProtectedRoute>
+          }
+        />
 
-        {/* ✅ VISIT DETAILS (THIS WAS WRONG EARLIER) */}
-       <Route path="/visit" element={<VisitDetails />} />
-	   <Route path="/subject/:id" element={<SubjectProfile />} />
+        <Route
+          path="/study/:code"
+          element={
+            <ProtectedRoute>
+              <StudyDetails />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/visit"
+          element={
+            <ProtectedRoute>
+              <VisitDetails />
+            </ProtectedRoute>
+          }
+        />
+		<Route path="/forgot-password" element={<ForgotPassword />} />
+
+        <Route
+          path="/subject/:id"
+          element={
+            <ProtectedRoute>
+              <SubjectProfile />
+            </ProtectedRoute>
+          }
+        />
+
       </Routes>
     </BrowserRouter>
   );

@@ -9,10 +9,10 @@ const studies = [
     enrolled: 1,
   },
   {
-    code: "05151",
+    code: "05151", 
     name: "SeptiTest",
     location: "Cambridge, MA",
-    enrolled: 8,
+    enrolled: 8, 
   },
   {
     code: "ABC2468",
